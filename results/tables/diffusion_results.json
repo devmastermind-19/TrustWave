@@ -1,0 +1,133 @@
+{
+  "ic_sensitivity": {
+    "0.01": {
+      "mean_spread": 13.77,
+      "std_spread": 3.6792798208345068,
+      "median_spread": 13.0,
+      "min_spread": 7,
+      "max_spread": 24,
+      "mean_duration": 2.735,
+      "n_simulations": 200,
+      "avg_spread_over_time": [
+        5.0,
+        12.5,
+        13.56,
+        13.74,
+        13.765,
+        13.77,
+        13.77
+      ],
+      "ci_95_lower": 7.9750000000000005,
+      "ci_95_upper": 22.0
+    },
+    "0.02": {
+      "mean_spread": 25.78,
+      "std_spread": 7.611281101102494,
+      "median_spread": 25.0,
+      "min_spread": 9,
+      "max_spread": 54,
+      "mean_duration": 4.19,
+      "n_simulations": 200,
+      "avg_spread_over_time": [
+        5.0,
+        19.715,
+        23.35,
+        24.82,
+        25.415,
+        25.625,
+        25.735,
+        25.775,
+        25.78,
+        25.78
+      ],
+      "ci_95_lower": 13.0,
+      "ci_95_upper": 43.0
+    },
+    "0.05": {
+      "mean_spread": 117.03,
+      "std_spread": 20.84584131187801,
+      "median_spread": 116.0,
+      "min_spread": 56,
+      "max_spread": 177,
+      "mean_duration": 9.365,
+      "n_simulations": 200,
+      "avg_spread_over_time": [
+        5.0,
+        41.87,
+        63.815,
+        82.32,
+        95.665,
+        104.43,
+        109.505,
+        112.805,
+        114.675,
+        115.625,
+        116.16,
+        116.525,
+        116.73,
+        116.79,
+        116.865,
+        116.91,
+        116.945,
+        116.97,
+        116.985,
+        117.005,
+        117.03,
+        117.03
+      ],
+      "ci_95_lower": 79.9,
+      "ci_95_upper": 155.0
+    },
+    "0.1": {
+      "mean_spread": 349.325,
+      "std_spread": 36.0578614867826,
+      "median_spread": 349.5,
+      "min_spread": 241,
+      "max_spread": 480,
+      "mean_duration": 10.92,
+      "n_simulations": 200,
+      "avg_spread_over_time": [
+        5.0,
+        77.925,
+        150.865,
+        223.26,
+        274.975,
+        306.29,
+        324.41,
+        335.315,
+        341.43,
+        345.085,
+        347.13,
+        348.215,
+        348.78,
+        349.04,
+        349.16,
+        349.21,
+        349.245,
+        349.255,
+        349.265,
+        349.275,
+        349.285,
+        349.295,
+        349.31,
+        349.32,
+        349.325,
+        349.325
+      ],
+      "ci_95_lower": 280.925,
+      "ci_95_upper": 416.07500000000005
+    }
+  },
+  "sir_result": {
+    "mean_total_infected": 1524.375,
+    "std_total_infected": 77.53157018273266,
+    "median_total_infected": 1521.0,
+    "n_simulations": 200,
+    "ci_95_lower": 1380.75,
+    "ci_95_upper": 1675.1
+  },
+  "diffusion_graph_size": {
+    "nodes": 10000,
+    "edges": 20041
+  }
+}

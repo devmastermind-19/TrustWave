@@ -1,0 +1,18 @@
+{
+  "total_runtime_seconds": 1552.0294210910797,
+  "dataset": {
+    "n_ratings": 664824,
+    "n_trust_edges": 487002,
+    "n_users": 49289,
+    "n_items": 139738
+  },
+  "best_recommendation": {
+    "model": "TrustAware",
+    "rmse": 1.0538073618206185
+  },
+  "trust_aware": {
+    "best_lambda": 0.1,
+    "test_rmse": 1.0538073618206185
+  },
+  "figures_generated": 18
+}
