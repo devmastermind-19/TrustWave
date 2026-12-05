@@ -2,8 +2,6 @@
 
 **TrustWave** is a social network analytics and recommender systems pipeline built on the **Epinions** trust and ratings dataset. It brings together trust-aware recommendation, information diffusion modeling, influence maximization, and group consensus strategies in a single reproducible Python framework.
 
----
-
 ## 1. About TrustWave
 
 Online rating matrices are typically sparse, making accurate personalization difficult from interaction data alone. **TrustWave** addresses this by coupling user-item rating histories with directed social trust relationships to improve recommendations and analyze how information spreads through a network:
