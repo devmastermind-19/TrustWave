@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "total_rows": 664824,
+    "columns": [
+      "user_id",
+      "item_id",
+      "rating"
+    ],
+    "dtypes": {
+      "user_id": "int32",
+      "item_id": "int32",
+      "rating": "float32"
+    },
+    "missing_values": {
+      "user_id": 0,
+      "item_id": 0,
+      "rating": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_user_item": 0,
+    "n_users": 40163,
+    "n_items": 139738,
+    "n_ratings": 664824,
+    "rating_min": 1.0,
+    "rating_max": 5.0,
+    "rating_mean": 3.991708993911743,
+    "rating_std": 1.2068439722061157,
+    "rating_distribution": {
+      "1.0": 43228,
+      "2.0": 50678,
+      "3.0": 75525,
+      "4.0": 194340,
+      "5.0": 301053
+    },
+    "sparsity": 0.9998815415568397,
+    "user_activity_stats": {
+      "mean": 16.55314593033389,
+      "median": 6.0,
+      "min": 1,
+      "max": 1023,
+      "std": 37.170669420342826
+    },
+    "item_popularity_stats": {
+      "mean": 4.757646452647097,
+      "median": 1.0,
+      "min": 1,
+      "max": 2026,
+      "std": 20.02102998036836
+    },
+    "issues": [
+      "No data quality issues detected"
+    ]
+  },
+  "trust": {
+    "total_edges": 487183,
+    "columns": [
+      "trustor",
+      "trustee",
+      "trust_value"
+    ],
+    "dtypes": {
+      "trustor": "int32",
+      "trustee": "int32",
+      "trust_value": "int8"
+    },
+    "missing_values": {
+      "trustor": 0,
+      "trustee": 0,
+      "trust_value": 0
+    },
+    "duplicate_edges": 0,
+    "n_unique_nodes": 49288,
+    "n_trustors": 33960,
+    "n_trustees": 49288,
+    "self_loops": 181,
+    "trust_value_distribution": {
+      "1": 487183
+    },
+    "is_binary_trust": true,
+    "is_directed": true,
+    "reciprocity": 0.4353867027379855,
+    "density": 0.00020054809698621774,
+    "issues": [
+      "181 self-loop(s) found"
+    ]
+  },
+  "overlap": {
+    "rating_users": 40163,
+    "trust_users": 49288,
+    "overlap": 40162,
+    "only_in_ratings": 1,
+    "only_in_trust": 9126,
+    "overlap_ratio_of_rating_users": 0.9999751014615442,
+    "overlap_ratio_of_trust_users": 0.81484336958286
+  }
+}
