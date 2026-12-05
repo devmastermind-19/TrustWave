@@ -1,0 +1,87 @@
+# =============================================================================
+# Trust-Aware Recommendation and Information Diffusion in Social Networks
+# Central Configuration File
+# Student: F233078
+# =============================================================================
+
+# --- Dataset Paths ---
+dataset:
+  ratings_path: "../ratings_data/epinions/ratings_data.txt"
+  trust_path: "../trust_data/epinions/trust_data.txt"
+  ratings_sep: " "
+  trust_sep: " "
+  ratings_columns: ["user_id", "item_id", "rating"]
+  trust_columns: ["trustor", "trustee", "trust_value"]
+
+# --- Reproducibility ---
+random_seed: 42
+
+# --- Data Splitting ---
+splitting:
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  strategy: "random"  # "random" or "temporal" if timestamps available
+
+# --- Recommendation Hyperparameters ---
+recommendation:
+  # User-based CF
+  user_cf:
+    similarity: "cosine"  # "cosine" or "pearson"
+    n_neighbors: 30
+    min_common_items: 3
+
+  # Matrix Factorization (SGD)
+  matrix_factorization:
+    n_factors: 20
+    learning_rate: 0.005
+    regularization: 0.02
+    n_epochs: 30
+    min_improvement: 0.0001
+    init_std: 0.1
+
+  # Trust-aware
+  trust_aware:
+    lambda_values: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+    best_lambda: 0.3  # will be selected via validation
+
+  # Ranking evaluation
+  ranking:
+    k_values: [5, 10, 20]
+    relevance_threshold: 4  # ratings >= this are considered relevant
+
+# --- Diffusion Parameters ---
+diffusion:
+  independent_cascade:
+    probabilities: [0.01, 0.02, 0.05, 0.1]
+    max_steps: 50
+    n_simulations: 200
+
+  sir:
+    infection_prob: 0.05
+    recovery_prob: 0.1
+    max_steps: 50
+    n_simulations: 200
+
+# --- Influence Maximization ---
+influence:
+  seed_budgets: [1, 3, 5, 10]
+  greedy_mc_simulations: 100
+  n_eval_simulations: 200
+
+# --- Group Recommendation ---
+group:
+  n_groups: 10
+  group_size: 5
+  top_n_items: 10
+
+# --- Output ---
+output:
+  results_dir: "results"
+  figures_dir: "results/figures"
+  tables_dir: "results/tables"
+  logs_dir: "results/logs"
+
+# --- Logging ---
+logging:
+  level: "INFO"
